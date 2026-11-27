@@ -18,3 +18,7 @@ this means >  create a terminal command named : forge, and when someone run it ,
 
 - what does bun link do ?
 bun link : this tells register my project globally as a CLI tool , before link it will only work inside the project.
+
+- - Agent mode is the part of Forge that takes a coding goal and works through the steps needed to complete it. You give it a goal like “Fix the Back option in Forge.” Forge figures out which files matter, reads them, proposes a change, and checks what happened.
+
+The central mental model is the model decides what to try next, and Forge controls what actually happens.
